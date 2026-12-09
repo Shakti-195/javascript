@@ -11,6 +11,7 @@ accountPassword = "21313113"
 accountCity = "Bengaluru"
 
 /*
+.
 prefer not to use var
 because of issue in block scope and functional scope 
 */
